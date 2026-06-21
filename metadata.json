@@ -1,0 +1,6 @@
+{
+  "name": "Kundal Boys",
+  "description": "An offline dominoes score tracker with history logging, designed for friends playing together.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
